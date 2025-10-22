@@ -34,4 +34,56 @@ caso 3 gerenciar usuario
 
 caso 4: configurar elevadores
 
+<table border="1">
+  <tr>
+    <td><b>Identificação</b></td>
+    <td>UC01 - Cadastrar</td>
+  </tr>
+  <tr>
+    <td><b>Função</b></td>
+    <td>Este caso de uso descreve o cadastro de pessoas no sistema de hotéis.</td>
+  </tr>
+  <tr>
+    <td><b>Atores</b></td>
+    <td>Usuário Master</td>
+  </tr>
+  <tr>
+    <td><b>Pré-condição</b></td>
+    <td>Não há.</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>
+      1. Possibilitar o uso ou gerenciamento de elevadores.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo principal</b></td>
+    <td>
+      Cadastro usuário cliente <br>
+      1. Usuário fornece informações de check in (nome, senha, nível + captura do rosto);<br>
+      2. Sistema armazena os dados do usuário. <br>
+<br>
+      Cadastro usuário gerenciador <br>
+      1. Usuário fornece informações de cadastro ()<br>
+      2. Sistema armazena os dados do usuário.<br>
+
+</td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Alternativo</b></td>
+    <td>
+      1. Caso alguma urna ainda não tenha transmitido votos, o sistema aguarda a recepção ou solicita intervenção administrativa;<br>
+      2. Caso haja inconsistências nos dados, o sistema é notificado para validação manual antes da finalização.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Exceção</b></td>
+    <td>
+      1. Falha na comunicação com as urnas impede o encerramento automático do processo;<br>
+      2. Erros de integridade nos dados de votos impossibilitam a consolidação, exigindo uma auditoria.
+    </td>
+  </tr>
+</table>
+
 
