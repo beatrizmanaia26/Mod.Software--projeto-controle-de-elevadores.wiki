@@ -62,30 +62,136 @@ caso 4: configurar elevadores
   <tr>
     <td><b>Fluxo principal</b></td>
     <td>
-      Cadastro usuário cliente <br>
-      1. Usuário fornece informações de check in (nome, senha, nível + captura do rosto);<br>
-      2. Sistema armazena os dados do usuário. <br>
-<br>
-      Cadastro usuário gerenciador <br>
-      1. Usuário fornece informações de cadastro ()<br>
+      Cadastro usuário cliente e gerenciador<br>
+      1. Usuário fornece informações de check in (nome, senha, telefoe, email, nível + captura do rosto, nivel autorização);<br>
       2. Sistema armazena os dados do usuário.<br>
-
+<br>
+  
 </td>
   </tr>
   <tr>
     <td><b>Fluxo Alternativo</b></td>
-    <td>
-      1. Caso alguma urna ainda não tenha transmitido votos, o sistema aguarda a recepção ou solicita intervenção administrativa;<br>
-      2. Caso haja inconsistências nos dados, o sistema é notificado para validação manual antes da finalização.
+    <td>Não há.
     </td>
   </tr>
   <tr>
     <td><b>Fluxo Exceção</b></td>
     <td>
-      1. Falha na comunicação com as urnas impede o encerramento automático do processo;<br>
-      2. Erros de integridade nos dados de votos impossibilitam a consolidação, exigindo uma auditoria.
+      1. Falha ao concluir cadastro<br>
+      2. Bancp de dados irresponsivo.<br>
     </td>
   </tr>
 </table>
 
+<table border="1">
+  <tr>
+    <td><b>Identificação</b></td>
+    <td>UC02 - Usar elevador</td>
+  </tr>
+  <tr>
+    <td><b>Função</b></td>
+    <td>Este caso de uso descreve o uso do elevador./td>
+  </tr>
+  <tr>
+    <td><b>Atores</b></td>
+    <td>Usuário Cliente</td>
+  </tr>
+  <tr>
+    <td><b>Pré-condição</b></td>
+    <td>Estar cadastrado</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>
+      1. Chegar a um andar.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo principal</b></td>
+    <td>
+      1. Usuário(s) entra(m) no elevador;<br>
+      2. Usuário seleciona o andar;<br>
+      3. Elevador indica o sentido que vai seguir; <br>
+      4. Elevador avança andares e mostra no display interno o andar que está;<br>
+<br>
+  
+</td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Alternativo</b></td>
+    <td>1. Andar VIP.<br>
+      1. Usuário(s) entra(m) no elevador;<br>
+      2. Usuário seleciona o andar vip que seja;<br>
+      3. Elevador valida o usuario com a identificação facial <br>
+      4. Elevador indica o sentido que vai seguir; <br>
+      5. Elevador avança andares e mostra no display interno o andar que está;<br>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Exceção</b></td>
+    <td>
+      1. Excedeu limite de peso do elevador:<br>
+        1. Usuário(s) entra(m) no elevador <br>
+        2. Peso excedido
+        3. Elevador emite um aviso e para o funcionamento até a situação ser regularizada.
+      2. Incendio: <br>
+        1. Sala de controle informa incêndio;<br>
+        2. Elevador vai imediatamente para o térreo e abre as portas;<br>
+      3. Outras emergências: <br>
+         1. Sala de controle informa situações de emergência;<br>
+         2. Elevador vai para o andar mais próximo, para e abre as portas <br>
+         3. Após todos saírem,  portas fecham e elevador permanece parado<br>
+    </td>
+  </tr>
+</table>
+
+<table border="1">
+  <tr>
+    <td><b>Identificação</b></td>
+    <td>UC03 - Gerenciar elevador </td>
+  </tr>
+  <tr>
+    <td><b>Função</b></td>
+    <td>Este caso de uso descreve o gerenciamento dos elevadores./td>
+  </tr>
+  <tr>
+    <td><b>Atores</b></td>
+    <td>Usuário Gerenciador, Sistema de controle</td>
+  </tr>
+  <tr>
+    <td><b>Pré-condição</b></td>
+    <td>Estar cadastrado</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><b>Fluxo principal</b></td>
+    <td>
+      1. Gerenciamento de disponibilidade:<br>
+      1. Gerenciador loga no sistema.
+      2. Gerenciador verifica a distribuição de elevadores por bloco de andares;<br>
+      3. Gerenciador atribuir blocos de andar por rede de elevador no sistema; <br>
+      4. Sistema salva as informações ajustadas;<br>
+--------------------------------------------------------------------------------<br>
+       2. Gerenciamento de incêndio/emergências:<br>
+       1. Sistema de controle informa a situação de incêndio<br>
+       2. Usuário gerenciador aciona os elevadores que devem entrar no modo incendio/emergência<br>
+<br>
+</td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Alternativo</b></td>
+      1. Não há necessidade de distribuição.<br>
+        1. A quantidade de elevador por bloco está dentro da norma<br>
+  </tr>
+  <tr>
+    <td><b>Fluxo Exceção</b></td>
+    <td>
+      1. Sistema inválido;<br>
+      2. Acionamento do modo incêndio/emergência falhou;<br>
+    </td>
+  </tr>
+</table>
 
