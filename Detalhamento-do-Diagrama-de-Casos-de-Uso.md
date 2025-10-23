@@ -14,9 +14,6 @@ atores:
 -usuario master -> gerenciar usuarios
 -usuario -> tem niveis de autorizacao
 -sala de comando: gerencia\registra log das acoes
-
-cadastro por reconhecimento??
-
 ------------------
 cadastrar pra usar o elevador (master cadastra user normal)
 -tipo 
