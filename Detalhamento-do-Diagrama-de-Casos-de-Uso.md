@@ -39,11 +39,11 @@ caso 4: configurar elevadores
 <table border="1">
   <tr>
     <td><b>Identificação</b></td>
-    <td>UC01 - Cadastrar</td>
+    <td>UC01 - Cadastrar Gerente</td>
   </tr>
   <tr>
     <td><b>Função</b></td>
-    <td>Este caso de uso descreve o cadastro de pessoas no sistema de hotéis.</td>
+    <td>Este caso de uso descreve o cadastro de gerente no sistema de hotéis.</td>
   </tr>
   <tr>
     <td><b>Atores</b></td>
@@ -56,7 +56,55 @@ caso 4: configurar elevadores
   <tr>
     <td><b>Pós-condição</b></td>
     <td>
-      1. Possibilitar o uso ou gerenciamento de elevadores.
+      1. Possibilitar o gerenciamento de elevadores.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo principal</b></td>
+    <td>
+      Cadastro usuário cliente e gerenciador<br>
+      1. Usuário fornece informações cadastro (nome, senha, telefoe, email, nível, nivel autorização);<br>
+      2. Sistema armazena os dados do usuário.<br>
+<br>
+  
+</td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Alternativo</b></td>
+    <td>Não há.
+    </td>
+  </tr>
+  <tr>
+    <td><b>Fluxo Exceção</b></td>
+    <td>
+      1. Falha ao concluir cadastro<br>
+      2. Banco de dados irresponsivo.<br>
+    </td>
+  </tr>
+</table>
+
+
+<table border="1">
+  <tr>
+    <td><b>Identificação</b></td>
+    <td>UC02 - Cadastrar Cliente</td>
+  </tr>
+  <tr>
+    <td><b>Função</b></td>
+    <td>Este caso de uso descreve o cadastro de clientes no sistema de hotéis.</td>
+  </tr>
+  <tr>
+    <td><b>Atores</b></td>
+    <td>Usuário Gerente</td>
+  </tr>
+  <tr>
+    <td><b>Pré-condição</b></td>
+    <td>Não há.</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>
+      1. Possibilitar o uso de elevadores.
     </td>
   </tr>
   <tr>
@@ -78,15 +126,16 @@ caso 4: configurar elevadores
     <td><b>Fluxo Exceção</b></td>
     <td>
       1. Falha ao concluir cadastro<br>
-      2. Bancp de dados irresponsivo.<br>
+      2. Banco de dados irresponsivo.<br>
     </td>
   </tr>
 </table>
 
+
 <table border="1">
   <tr>
     <td><b>Identificação</b></td>
-    <td>UC02 - Usar elevador</td>
+    <td>UC03 - Usar elevador</td>
   </tr>
   <tr>
     <td><b>Função</b></td>
@@ -148,7 +197,7 @@ caso 4: configurar elevadores
 <table border="1">
   <tr>
     <td><b>Identificação</b></td>
-    <td>UC03 - Gerenciar elevador </td>
+    <td>UC04 - Gerenciar elevador </td>
   </tr>
   <tr>
     <td><b>Função</b></td>
