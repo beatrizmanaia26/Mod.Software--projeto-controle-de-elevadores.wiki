@@ -60,9 +60,9 @@ Além disso, o projeto deve considerar **situações de emergência**, **reconhe
 ## 📦 Entregas
 
 As entregas do projeto devem seguir as etapas propostas pelo laboratório:
-- Diagrama de Caso de Uso
-- Diagrama de Classes
-- Diagrama de Sequência
-- Diagrama de Estados
-- Diagrama de Atividades
-- Diagrama de Componentes e Implementação
+- [Diagrama de Caso de Uso](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/1.-Detalhamento-do-Diagrama-de-Casos-de-Uso)
+- [Diagrama de Classes](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/2.-Diagrama-de-Classe)
+- [Diagrama de Sequência](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/3.-Diagrama-de-Sequ%C3%AAncia)
+- [Diagrama de Estados](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/4.-Diagrama-de-Estados)
+- [Diagrama de Atividades](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/5.-Diagrama-de-Atividade)
+- [Diagrama de Componentes e Implementação](https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores/wiki/6.-Diagrama-de-Componentes-e-Implanta%C3%A7%C3%A3o)
