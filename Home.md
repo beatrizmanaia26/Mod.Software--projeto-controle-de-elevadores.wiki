@@ -13,74 +13,50 @@ Projeto criado por:
 * [Lucas Kerr](https://github.com/Adelgrin) | RA: 22.123.032-9
 * [Marcela Nalesso](https://github.com/Marcela1204) | RA: 22.222.011-3
 
-* Link do git hub: 
-* Link do git hub2: 
+* Link do git hub: https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores
+* Link do git hub2: https://github.com/beatrizmanaia26/Mod.Software--projeto-controle-de-elevadores.git
 <br>
 
 ## Apresentação do Problema: Projeto Controle de Elevadores
 
-### 📖 Descrição
-Sua empresa foi contratada para modelar um novo sistema para votação eletrônica,  
-chamado **UE**, dividido em dois módulos: **de votação (UEv)** e **de gerenciamento (UEg)**.  
+### 🧩 Apresentação do Problema
 
-Como estratégia, cada equipe na empresa será responsável por desenvolver um módulo da UE.  
+O projeto consiste em **modelar um sistema de controle de elevadores** para uma rede de hotéis, utilizando **UML (Unified Modeling Language)**.  
+A proposta parte da necessidade de gerenciar múltiplos elevadores em diferentes unidades hoteleiras, garantindo **segurança, eficiência e controle centralizado**.
 
-### 📌 Requisitos Iniciais
-As informações disponibilizadas como requisitos iniciais são:
+O sistema deverá permitir que todas as operações sejam geridas a partir de uma **Sala de Comando**, com **controle de acesso individualizado**, **registro de ações em logs auditáveis** e suporte a **configurações específicas de cada hotel**, como número de elevadores, andares atendidos e níveis de autorização dos usuários.
 
-- Cada **UEg** deve suportar até **100 UEv** vinculados a ele.  
-- Os **UEv** vinculados a um **UEg** devem ser cadastrados e validados.  
-- As ações no **UEv** para o eleitor são:  
-  - Confirmar número de inscrição  
-  - Selecionar candidato  
-  - Confirmar voto  
-  - Selecionar candidato novamente  
-  - Voto em branco  
-  - Voto nulo  
+Além disso, o projeto deve considerar **situações de emergência**, **reconhecimento facial para andares VIP**, e **monitoramento em tempo real** do estado dos elevadores (posição, direção, carga, etc.).
 
-- Cada **UEv** deve suportar eleições para até **8 cargos**.  
+<br>
 
-- O **UEg** deve:  
-  - Totalizar a quantidade de votos por UEv  
-  - Disponibilizar a lista de candidatos e de eleitores em cada UEv  
+### ⚙️ Requisitos
 
-### 🧑‍🤝‍🧑 Candidatos
-Os candidatos devem ser identificados por:  
-- Cargo a que estão concorrendo  
-- Nome  
-- Apelido  
-- Número  
-- Fotografia  
+#### 🧠 Requisitos Funcionais
 
-> Todas estas informações devem ser idênticas a cada UEv e fornecidas pela respectiva UEg.  
+1. O controle dos elevadores deve ser centralizado em uma **Sala de Comando**.  
+2. O sistema deve possuir **autenticação individualizada** com diferentes níveis de acesso (usuário comum e usuário master).  
+3. Todas as ações devem ser **registradas em logs auditáveis**.  
+4. O sistema deve gerenciar **chamadas externas** (botoeiras nos andares) e **internas** (seleção de andares no painel do elevador).  
+5. Deve ser possível configurar o **número de elevadores por unidade** e os **andares atendidos por cada grupo de elevadores**.  
+6. Em unidades com mais de 20 andares, os elevadores devem ser divididos em grupos (máximo de 12 andares por grupo).  
+7. Andares VIP devem ter **acesso restrito via reconhecimento facial**, configurado no **check-in do hóspede**.  
+8. Cada elevador deve possuir um **display interno** com informações de andar e paradas futuras.  
+9. O lado externo deve exibir **indicadores de direção** e **andar atual**.  
+10. Em caso de **incêndio**, todos os elevadores devem **descer ao térreo e abrir as portas automaticamente**.  
+11. Em **outras emergências**, o elevador deve **ir ao andar mais próximo, abrir as portas, aguardar evacuação e permanecer parado**.  
+12. O sistema deve monitorar a **carga máxima** do elevador e **interromper a operação** se for excedida.  
+13. Exibir **data e hora do último login** de cada usuário controlador.  
 
-### 🪪 Eleitores
-Os eleitores são identificados por:  
-- Número do documento  
-- Nome  
+#### ⚙️ Requisitos Não Funcionais
 
-> Opcionalmente, o eleitor pode possuir uma foto cadastrada.  
+- O sistema deve ser **seguro**, com controle de autenticação e auditoria.  
+- A **interface de gerenciamento** deve ser clara, intuitiva e responsiva.  
+- O sistema deve permitir **configuração dinâmica** dos parâmetros de operação.  
+- Deve garantir **alta disponibilidade** e **resposta rápida** a comandos de emergência.
 
-### 📊 Resultados
-Os resultados devem ser apresentados em forma de **tabelas ou gráficos**, separados por UEv e totalizados.  
-Também devem ser contabilizados:  
-- Votos brancos  
-- Votos nulos  
-- Eleitores ausentes  
+<br>
 
-### 🔒 Segurança
-- **UEv** e **UEg** devem assegurar a impossibilidade de que o mesmo eleitor vote duas vezes, na mesma UEv ou em UEv diferentes.  
+## 📦 Entregas
 
-### 🔌 Funcionamento
-- Após autenticada e carregada pela **UEg**, uma **UEv** deve funcionar de forma **autônoma**, sem a necessidade de conexão com a UEg.  
-- Apenas para o envio dos votos apurados a **UEv** deve solicitar uma nova comunicação.  
-
-### 📢 Observação
-Os requisitos apresentados devem ser detalhados pela sua empresa conforme as boas práticas de levantamento de requisitos.  
-**Novos requisitos podem e devem ser inseridos nesta lista.**  
-
-
-## Entregas
-[1. Detalhamento do Diagrama de Casos de Uso](https://github.com/beatrizmanaia26/Mod.Software-proj-urna-eletronica/wiki/1.-Detalhamento-do-Diagrama-de-Casos-de-Uso)   
-
-## Métodos
+As entregas do projeto devem seguir as etapas propostas pelo laboratório:
