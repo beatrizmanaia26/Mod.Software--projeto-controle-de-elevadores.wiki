@@ -60,3 +60,9 @@ Além disso, o projeto deve considerar **situações de emergência**, **reconhe
 ## 📦 Entregas
 
 As entregas do projeto devem seguir as etapas propostas pelo laboratório:
+- Diagrama de Caso de Uso
+- Diagrama de Classes
+- Diagrama de Sequência
+- Diagrama de Estados
+- Diagrama de Atividades
+- Diagrama de Componentes e Implementação
